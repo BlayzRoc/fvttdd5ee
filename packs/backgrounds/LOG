@@ -1,0 +1,7 @@
+2027/01/01-19:06:35.974 35e4 Recovering log #463
+2027/01/01-19:06:36.080 35e4 Delete type=0 #463
+2027/01/01-19:06:36.081 35e4 Delete type=3 #461
+2027/01/01-19:18:14.674 b64 Level-0 table #468: started
+2027/01/01-19:18:14.674 b64 Level-0 table #468: 0 bytes OK
+2027/01/01-19:18:14.722 b64 Delete type=0 #466
+2027/01/01-19:18:14.772 b64 Manual compaction at level-0 from '!items!TvT6VUtVkejrMNzI' @ 72057594037927935 : 1 .. '!items!yYQfODm3qvtJBBPM' @ 0 : 0; will stop at (end)

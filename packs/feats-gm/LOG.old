@@ -1,0 +1,8 @@
+2027/01/01-19:03:55.320 674 Recovering log #383
+2027/01/01-19:03:55.427 674 Delete type=0 #383
+2027/01/01-19:03:55.427 674 Delete type=3 #381
+2027/01/01-19:05:28.745 b64 Level-0 table #388: started
+2027/01/01-19:05:28.746 b64 Level-0 table #388: 0 bytes OK
+2027/01/01-19:05:28.805 b64 Delete type=0 #386
+2027/01/01-19:05:28.938 b64 Manual compaction at level-0 from '!items!007AukW1QWX51R96' @ 72057594037927935 : 1 .. '!items.effects!lqx29a9PYAA4kIUK.RQBVXd7HqnAC5EtB' @ 0 : 0; will stop at (end)
+2027/01/01-19:05:28.938 b64 Manual compaction at level-1 from '!items!007AukW1QWX51R96' @ 72057594037927935 : 1 .. '!items.effects!lqx29a9PYAA4kIUK.RQBVXd7HqnAC5EtB' @ 0 : 0; will stop at (end)

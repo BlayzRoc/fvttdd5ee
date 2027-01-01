@@ -1,0 +1,222 @@
+{
+  "id": "dnd5e-extras",
+  "title": "D&D 5E Extras",
+  "version": "1.21.2",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "description": "<p>Adds plenty of missing content for D&amp;D 2014 like races, classes, spells an more.</p><section id=\"secret-4JDsCujQvOZFHA1r\" class=\"secret\"><p>I recommend disabling the Compendium Browser's original \"Subclass (SRD) 5.1\". This will not affect the game in any other way than hiding duplicate subclasses from the list.</p></section><p>All rights belong to Wizards of the Coast. This is a fan made pack and is not made for publishing or mass sharing.</p>",
+  "authors": [
+    {
+      "name": "BlayzRoc",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://github.com/BlayzRoc/fvttdd5ee/releases/latest/download/module.json",
+  "download": "https://github.com/BlayzRoc/fvttdd5ee/releases/download/1.21.2/module.zip",
+  "flags": {
+    "canUpload": true,
+    "dnd5e": {
+      "sourceBooks": {
+        "D&D 5E Extras": "D&D 5E Extras"
+      },
+      "spellLists": [
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.VnbMTNTDh0uPmhW2",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.yor2detk2csMuolI",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.peuwU2U4enT7Uy6q",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.LDdu5NWvkNnWsjAW",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.OlCMIkHb7Z6rPwK4",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.v0OTjZ4LoMFXaUqe",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.K8c0BLZFdTy1qu2b",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.fORQOYGc03zivYaQ",
+        "Compendium.dnd5e-extras.rules.JournalEntry.RBuSVOh3qDB6pGhR.JournalEntryPage.uQfYitaxcr52yxJW"
+      ]
+    }
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "packs": [
+    {
+      "name": "races",
+      "label": "Races (Extras)",
+      "path": "packs/races",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "classes",
+      "label": "Classes (Extras)",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "backgrounds",
+      "label": "Backgrounds (Extras)",
+      "path": "packs/backgrounds",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "feats",
+      "label": "Feats (Extras)",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "spells",
+      "label": "Spells (Extras)",
+      "path": "packs/spells",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "items",
+      "label": "Items (Extras)",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "actors",
+      "label": "Actors (Extras)",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "tables",
+      "label": "Tables (Extras)",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "feats-gm",
+      "label": "Feats (GM) (Extras)",
+      "path": "packs/feats-gm",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "rules",
+      "label": "Rules (Extras)",
+      "path": "packs/rules",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "label": "Macros (Extras)",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "D&D 5E Legacy Extras",
+      "sorting": "a",
+      "color": "#800000",
+      "packs": [
+        "actors",
+        "macros",
+        "rules",
+        "tables"
+      ],
+      "folders": [
+        {
+          "name": "Character Features",
+          "sorting": "m",
+          "color": "#960000",
+          "packs": [
+            "races",
+            "classes",
+            "backgrounds",
+            "feats",
+            "feats-gm"
+          ],
+          "folders": []
+        },
+        {
+          "name": "Spells & Items",
+          "sorting": "m",
+          "color": "#af0000",
+          "packs": [
+            "spells",
+            "items"
+          ],
+          "folders": []
+        }
+      ]
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "url": "https://github.com/BlayzRoc/fvttdd5ee"
+}
